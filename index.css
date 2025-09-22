@@ -1,0 +1,854 @@
+*{
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  margin: 0;
+  }
+ @font-face {
+  font-family: 'Roboto';
+  src: url('RobotoCondensed-ExtraBold.ttf') format('truetype');
+  font-weight: normal;
+}
+@font-face {
+  font-family: 'Oswald';
+  src: url('Oswald-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+
+:root{
+  --amarelo: #FDCA04;
+  --preto: #131313;
+  --quasePreto:#1e1e1e;
+}  
+  nav{
+    z-index: 1;
+left: 100%;
+transition: all 0.8s;
+  width: 100%;
+  position: fixed;
+  background-color: #222222;
+  color: #fff;
+  height: 100%;
+}
+nav ul li{
+  padding-top: 4rem;
+  text-align: center;
+}
+.ativo{
+  left: 0;
+}
+
+header{
+  padding-bottom: 24em;
+  color: #fff;
+  background-color: #131313;
+}
+.topo-header{
+  position: relative;
+  padding: 2px 4px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.topo-header .logo{
+  color: #FDCA04;
+  font-family: 'Roboto';
+  position: absolute;
+  padding: 4px 5px;
+  border-radius: 20px;
+  border: 2px dashed #FDCA04;
+}
+.topo-header .logo>span{
+  color: #fff;
+}
+.topo-header img{
+  width: 13%;
+  margin-left: 19em;
+  border-radius: 8px;
+  z-index: 2;
+  padding: 3px 5px;
+  background-color: #fff;
+}
+.texto{
+  margin-top: 4em;
+  text-align: center;
+}
+.texto h1{
+  color: #fff;
+  font-family: 'Oswald';
+  font-size: 2.6em;
+}
+span,strong{
+  color: var(--amarelo);
+}
+.texto p{
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-family: 'Roboto';
+}
+.texto a{
+  padding: 8px 35px;
+  font-family: 'Roboto';
+  border-radius: 8px;
+  text-align: center;
+}
+.texto a:nth-of-type(1){
+  color: #000;
+  margin-right: 20px;
+  background-color: var(--amarelo);
+}
+.texto a:nth-of-type(2){
+  color: #FDCA04;
+  border: 2px solid #FDCA04;
+}
+.pals{
+  position: relative;
+  margin-top: 2em;
+}
+.pals .pal1{
+  margin-top: 12em;
+  width: 95%;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  padding: 30px 1px;
+  background-color: #fff;
+}
+.pals .pal2{
+  width: 95%;
+  margin-top: 7em;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  padding: 30px 1px;
+  background-color: #FDCA04;
+}
+header .imagem{
+  position: relative;
+}
+header .imagem img{
+  top: -24em;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-bottom: 8px solid #FDCA04;
+  width: 100%;
+  position: absolute;
+}
+
+/* SECÇÃO SOBRE O EU PROFUNDO  */
+.Sobre_Eu_profundo{
+  padding-bottom: 4em;
+  background-color: var(--quasePreto);
+  padding-top: 4em;
+}
+.Sobre_Eu_profundo .texto h1{
+  color: #fff;
+ text-align: center;
+  font-size: 4.4em;
+}
+.Sobre_Eu_profundo img{
+  margin-top: 1em;
+  border-radius: 140px;
+  box-shadow: 5px 5px 12px 8px #FDCA04;
+  margin-left: 4px;
+  width: 75%;
+}
+fieldset{
+  margin-top: 1.5em;
+  padding: 7px 5px;
+  font-weight: 300;
+  font-size: 18px;
+  color: #fff;
+  border-radius: 20px;
+  border: 4px solid #FDCA04;
+}
+fieldset>legend{
+  font-size: 1.8em;
+  font-family: 'Oswald';
+}
+
+/* SECÇÃO QUAL É O SEU? */
+.Qual_e_o_seu{
+  padding-bottom: 5em;
+  padding-top: 4em;
+  background-color:var(--preto);
+}
+.Qual_e_o_seu h1{
+  font-size: 5em;
+}
+
+/* COMO LIBERTAR? */
+.como_libertar{
+  padding-bottom: 2em;
+  background-color:var(--quasePreto);
+  padding-top: 4em;
+}
+.como_libertar h1{
+  font-size: 4.2em;
+}
+.como_libertar .ImgPrincipal{
+  margin-top: 1em;
+  box-shadow: 5px 5px 12px 10px #FDCA04;
+  border-radius: 140px;
+  margin-left: 35px;
+  width: 78%;
+}
+.como_libertar .card-container{
+  margin-top: 10em;
+}
+.como_libertar .card{
+  transition: all 0.8s;
+  padding-bottom: 0.8em;
+  border-right: 7px solid #FDCA04; 
+  margin-top: 3em;
+  border-radius: 8px;
+  width: 84%;
+  margin-left: 35px;
+  background-color: var(--preto);
+}
+.card:hover{
+  border: none;
+  box-shadow:5px 5px 12px 8px #FDCA04;
+  scale: 1.1;
+}
+.como_libertar .card img{
+  border-radius: 4px;
+  border-bottom: 2px solid #FDCA04;
+  width: 100%;
+}
+.como_libertar .card h2{
+  font-family: 'Oswald';
+  font-size: 2em;
+  color: var(--amarelo);
+}
+.como_libertar .card p{
+  color: #fff;
+  padding:  4px 4px 10px 4px;
+  font-size: 18px;
+  font-family: 'Roboto';
+}
+.como_libertar .card a{
+  font-family: 'Roboto';
+   margin-left: 10.4em; 
+  padding: 8px 30px;
+  border-radius: 8px;
+  background-color: var(--amarelo);
+  color: var(--preto);
+}
+
+/* SECÇÃO PESSOAS LIBERTADAS */
+
+.pessoas_libertadas{
+  padding-top: 4em;
+  padding-bottom: 7em;
+  background-color: var(--preto);
+}
+.pessoas_libertadas .texto h1{
+  font-size: 3.5em;
+}
+.cards-pessoa{
+  margin-top: 7em;
+}
+.cards-pessoa .card{
+  transition: all 0.8s;
+  margin-top: 3em;
+  border-radius: 8px;
+  border-right: 8px solid #FDCA04;
+  padding: 8px 4px 1em 8px;
+  margin-left: 30px;
+  background-color: #262626;
+  width: 85%;
+}
+.cards-pessoa .card img{
+  width: 60%;
+  border: 3px dashed  #FDCA04;
+  height: 170px;
+  border-radius: 150px;
+}
+.cards-pessoa .card> h2{
+  margin-top: 5px;
+  color: var(--amarelo);
+  font-size:2em ;
+  font-family: 'Oswald';
+}
+.cards-pessoa .card>p{
+  color: #fff;
+  font-size: 18px;
+  font-family: 'Roboto';
+  margin-bottom: 12px;
+}
+.cards-pessoa .card>a{
+  font-family: 'Roboto';
+  margin-left: 9em;
+  color: var(--amarelo);
+  border: 2px solid #FDCA04 ;
+  border-radius: 30px;
+  padding: 8px 40px;
+}
+
+/* FOOTER */
+footer{
+  color: #fff;
+  text-align: center;
+  background-color: var(--quasePreto);
+  padding-top: 15px;
+}
+footer h1{
+  margin-left: 4px;
+  width: 40%;
+  font-size: 1.1em;
+  font-family: 'Roboto';
+  padding: 4px 0px;
+  border-radius: 20px;
+  border: 2px dashed #FDCA04;
+}
+footer h2{
+  margin-top: 2em;
+ font-family: 'Oswald';
+}
+
+/*RESPONSIVIDADE*/
+
+@media screen and (max-width:480px){
+
+nav{
+  height: 100%;
+} 
+header{
+  padding-bottom: 31em;
+}
+.topo-header{
+  padding: 5px;
+}
+.topo-header .logo{
+  font-size: 25px;
+}
+.topo-header .menu{
+  margin-left: 25em;
+  border-radius: 12px ;
+  width:15% ;
+}
+header  .texto{
+  padding: 0px 1px;
+  }
+.texto h1{
+  font-size: 3.6em;
+}
+.texto p{
+  font-size: 26px;
+}
+.texto a{
+  font-size: 23px;
+}
+.texto a:nth-of-type(1){
+  margin-right: 40px;
+}
+.pals .pal1{
+  width: 100%;
+}
+.pals .pal2{
+  width: 100%;
+}
+
+/* SECÇÃO SOBRE O EU PROFUNDO */
+.Sobre_Eu_profundo .texto h1{
+  font-size: 5.4em;
+}
+.Sobre_Eu_profundo img{
+  width: 75%;
+  border-radius: 180px;
+}
+fieldset{
+  font-size: 24px;
+  margin: 1.5em 3px 0 3px;
+}
+fieldset legend{
+  font-size: 2.1em;
+}
+
+/* SECÇÃO QUAL É O SEU */
+.Qual_e_o_seu h1{
+  font-size: 5.2em;
+}
+
+/* SECÇÃO COMO LIBERTAR ELE? */
+.como_libertar h1{
+  font-size: 4.8em;
+}
+.como_libertar .ImgPrincipal{
+  width: 78%;
+  margin-left: 3.5em;
+  border-radius: 180px;
+}
+.como_libertar .card{
+  padding-bottom: 1em;
+  width: 85%;
+  margin-left: 40px;
+}
+.como_libertar .card h2{
+  font-size: 2.8em;
+}
+.como_libertar .card p{
+  padding: 0 2px 14px 2px;
+  font-size: 24px;
+}
+.como_libertar .card a{
+  margin-left: 10em;
+  font-size: 25px;
+}
+
+/* PESSOAS QUE SE LIBERTARAM */
+.pessoas_libertadas .texto h1{
+  font-size: 4.6em;
+}
+.pessoas_libertadas .card{
+  margin-left: 40px;
+  width: 85%;
+  padding: 8px 4px 1em 8px;
+}
+.pessoas_libertadas .card img{
+  width: 60%;
+  height: 230px;
+  border-radius: 180px;
+}
+.pessoas_libertadas .card h2{
+  font-size: 2.6em;
+}
+.pessoas_libertadas .card p{
+  font-size: 24px;
+  padding-bottom: 10px;
+}
+.pessoas_libertadas .card a{
+  margin-left: 9.1em;
+  font-size: 24px;
+}
+/* FOOTER */ 
+footer h1{
+  font-size: 1.5em;
+}
+footer h2{
+  font-size: 2em;
+}
+} 
+
+@media screen and (max-width:414px){
+
+.topo-header{
+  padding: 5px;
+}
+.topo-header .menu{
+  margin-left: 21.4em;
+}
+header{
+  padding-bottom: 24em;
+}
+header .texto h1{
+  font-size:3em;
+}
+header .texto p{
+  font-size: 20px;
+}
+header .texto a{
+  font-size: 21px;
+}
+.pals .pal1{
+  width: 100%;
+}
+.pals .pal2{
+  width: 100%;
+}
+/*SOBRE O EU PROFUNDO*/
+.Sobre_Eu_profundo .texto h1{
+  font-size: 4.8em;
+}
+.Sobre_Eu_profundo img{
+  border-radius: 180px;
+}
+fieldset{
+  margin-left: 3px;
+  margin-right:3px;
+  font-size: 22px;
+  margin-top: 1em;
+}
+fieldset legend{
+  font-size: 1.9em ;
+}
+/*SECÇÃO QUEL É O SEU?*/
+.Qual_e_o_seu h1{
+  font-size: 4.6em;
+  margin-bottom: 1em;
+}
+/*SECÇÃO COMO LIBERTAR*/
+
+.como_libertar h1{
+  font-size: 4.6em;
+}
+.como_libertar .ImgPrincipal{
+  border-radius: 180px;
+  margin-left: 44px;
+}
+.como_libertar .card{
+  padding-bottom: 1em;
+  margin-left: 28px;
+  width: 85%;
+}
+.como_libertar .card h2{
+  padding: 0 2px;
+  font-size: 2.2em;
+}
+.como_libertar .card p{
+  padding: 0 2px 11px 2px;
+  font-size: 21px;
+}
+.como_libertar .card a{
+  margin-left: 10em;
+  font-size: 21px;
+}
+
+/*SECÇÃO PESSOAS LIBERTADAS*/
+
+.pessoas_libertadas .texto h1{
+  font-size: 4.1em;
+}
+.pessoas_libertadas .card{
+  margin-left: 34px;
+}
+.pessoas_libertadas  .card img{
+  height: 195px;
+}
+.pessoas_libertadas .card h2{
+  font-size: 2.4em;
+}
+.pessoas_libertadas .card p{
+  font-size: 21px;
+}
+.pessoas_libertadas .card a{
+  margin-left: 7.6em;
+  font-size: 22px;
+}
+/* FOOTER */
+footer h1{
+  font-size: 1.4em;
+}
+footer h2{
+  font-size: 1.8em;
+}
+}
+
+@media screen and (max-width:393px){
+
+header{
+  padding-bottom: 21em;
+}
+.topo-header .logo{
+  font-size: 21px;
+}
+.topo-header .menu{
+  margin-left:20.4em;
+  border-radius: 11px;
+  width: 15%;
+}
+header .texto h1{
+  font-size: 3em;
+}
+header .texto p{
+  font-size: 23px;
+}
+header .texto a:nth-of-type(1){
+  margin-right: 30px;
+}
+/*SOBRE O EU PROFUNDO*/
+.Sobre_Eu_profundo fieldset>legend{
+  font-size:1.8em;
+}
+fieldset{
+  margin: 1.5em 5px 0 5px;
+  font-size: 20px;
+}
+/*QUAL É O SEU*/
+.Qual_e_o_seu h1{
+  font-size: 6em;
+}
+/*COMO LIBERTAR ELE*/
+.como_libertar .card a{
+  font-size: 21px;
+  margin-left:9em ;
+}
+/*PESSOAS QUE SE LIBERTARAM*/
+.pessoas_libertadas .card p{
+  padding-bottom: 7px;
+}
+.pessoas_libertadas .card a{
+  font-size: 21px;
+  margin-left: 7.2em;
+}
+/*FOOTER*/
+footer h1{
+  font-size: 1.3em;
+}
+footer h2{
+  font-size: 1.8em;
+}
+}
+
+@media screen and (max-width:375px){
+
+header{
+  padding-bottom: 19.5em;
+}
+.topo-header .menu{
+  margin-left: 19.4em;
+}
+header .texto h1{
+  font-size: 2.7em;
+}
+header .texto p{
+  font-size: 19px;
+}
+/*SOBRE O EU PROFUNDO*/
+.Sobre_Eu_profundo .texto h1{
+  font-size: 4.5em;
+  width: 100%;
+}
+.Sobre_Eu_profundo fieldset>legend{
+  font-size:1.9em;
+}
+fieldset{
+  margin: 1.6em 5px 0 5px;
+  font-size: 20px;
+}
+/*COMO LIBERTAR ELE*/
+
+.como_libertar .texto h1{
+  font-size: 3.7em;
+  margin-bottom: 20px;
+}
+.como_libertar .card{
+  margin-left: 28px;
+}
+.como_libertar .card h2{
+  font-size: 2.1em;
+}
+.como_libertar .card p{
+  font-size: 19px;
+}
+.como_libertar .card a{
+  font-size: 21px;
+  margin-left: 8.1em;
+}
+/*PESSOAS LIBERTADAS*/
+
+.pessoas_libertadas .texto h1{
+  font-size: 3.5em;
+}
+.pessoas_libertadas .card{
+  margin-left: 28px;
+}
+.pessoas_libertadas .card img{
+  height: 177px;
+}
+.pessoas_libertadas .card h2{
+  font-size: 2.2em;
+}
+.pessoas_libertadas .card p{
+  font-size: 19px;
+}
+.pessoas_libertadas .card a{
+  margin-left: 6.4em;
+  font-size: 21px;
+}
+/*FOOTER*/
+footer h1{
+  font-size: 1.2em;
+}
+footer h2{
+  font-size: 1.8em;
+}
+}
+
+@media screen and (max-width:360px){
+
+header{
+  padding-bottom: 18em;
+}
+.topo-header .logo{
+  font-size: 19px;
+}
+.topo-header .menu{
+  width: 16%;
+  border-radius: 10px;
+  margin-left: 18.3em;
+}
+header .texto h1{
+  font-size: 2.7em;
+}
+header .texto p{
+  font-size: 19.5px;
+}
+header .texto a{
+  font-size: 19px;
+}
+/*SOBRE O EU PROFUNDO*/
+.Sobre_Eu_profundo .texto h1{
+  font-size: 4.2em;
+  width: 100%;
+}
+.Sobre_Eu_profundo img{
+  width: 78%;
+}
+.Sobre_Eu_profundo fieldset>legend{
+  font-size:1.9em;
+}
+fieldset{
+  margin: 1.6em 3px 0 3px;
+  font-size: 19px;
+}
+/*QUAL É O SEU*/
+
+.Qual_e_o_seu h1{
+  font-size: 5.5em;
+}
+/*COMO LIBERTAR ELE*/
+
+.como_libertar .texto h1{
+  font-size: 3.8em;
+  margin-bottom: 20px;
+}
+.como_libertar .card{
+  margin-left: 27px;
+}
+.como_libertar .card h2{
+  font-size: 2.1em;
+}
+.como_libertar .card p{
+  font-size: 19px;
+}
+.como_libertar .card a{
+  font-size: 19px;
+  margin-left: 8.7em;
+}
+/*PESSOAS LIBERTADAS*/
+
+.pessoas_libertadas .texto h1{
+  font-size: 3.5em;
+}
+.pessoas_libertadas .card img{
+  height: 168px;
+}
+.pessoas_libertadas .card h2{
+  font-size: 2.2em;
+}
+.pessoas_libertadas .card p{
+  font-size: 18.4px;
+}
+.pessoas_libertadas .card a{
+  margin-left: 6.2em;
+  font-size: 21px;
+}
+/*FOOTER*/
+footer h1{
+  font-size: 1.2em;
+}
+footer h2{
+  font-size: 1.8em;
+}
+}
+
+@media screen and (max-width:320px){
+
+header{
+  padding-bottom: 13.5em;
+}
+.topo-header .logo{
+  font-size: 19px;
+}
+.topo-header .menu{
+  width: 16%;
+  border-radius: 10px;
+  margin-left: 16.2em;
+}
+header .texto h1{
+  font-size: 2.4em;
+}
+header .texto p{
+  font-size: 18px;
+}
+header .texto a{
+  font-size: 15px;
+}
+header .texto a:nth-of-type(1){
+  margin-right: 20px;
+}
+/*SOBRE O EU PROFUNDO*/
+.Sobre_Eu_profundo .texto h1{
+  font-size: 3.7em;
+  width: 100%;
+}
+.Sobre_Eu_profundo img{
+  margin-left: -2px;
+  width: 80%;
+}
+.Sobre_Eu_profundo fieldset>legend{
+  font-size:1.8em;
+}
+fieldset{
+  margin: 1.6em 3px 0 3px;
+  font-size: 18px;
+}
+/*QUAL É O SEU*/
+
+.Qual_e_o_seu h1{
+  font-size: 4.5em;
+}
+/*COMO LIBERTAR ELE*/
+
+.como_libertar .texto h1{
+  font-size: 3.2em;
+  margin-bottom: 20px;
+}
+.como_libertar .ImgPrincipal{
+  width: 80%;
+  margin-left: 31px;
+}
+.como_libertar .card{
+  width: 80%;
+  margin-left: 32px;
+}
+.como_libertar .card h2{
+  font-size: 1.5em;
+}
+.como_libertar .card p{
+  font-size: 19px;
+}
+.como_libertar .card a{
+  font-size: 18px;
+  margin-left: 6.8em;
+}
+/*PESSOAS LIBERTADAS*/
+
+.pessoas_libertadas .texto h1{
+  font-size: 3.1em;
+}
+.pessoas_libertadas .card{
+  margin-left: 25px;
+}
+.pessoas_libertadas .card img{
+  height: 158px;
+}
+.pessoas_libertadas .card h2{
+  font-size: 1.9em;
+}
+.pessoas_libertadas .card p{
+  font-size: 18.4px;
+}
+.pessoas_libertadas .card a{
+  margin-left: 5em;
+  font-size: 20px;
+}
+/*FOOTER*/
+footer h1{
+  font-size: 0.9em;
+}
+footer h2{
+  font-size: 1.5em;
+}
+}
