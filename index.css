@@ -153,6 +153,7 @@ header .imagem img{
   width: 75%;
 }
 fieldset{
+  font-family:Arial;
   margin-top: 1.5em;
   padding: 7px 5px;
   font-weight: 300;
